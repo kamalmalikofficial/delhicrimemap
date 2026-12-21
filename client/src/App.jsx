@@ -13,6 +13,9 @@ import delhiWards from "./data/Delhi_Wards.json";
 import WardHeatMap from "./compo/heatmap";
 
 import "./App.css";
+import React from 'react'
+import ReactDOM from 'react-dom'
+import Snowfall from 'react-snowfall'
 
 // ======================================================
 // CONFIG
