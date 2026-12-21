@@ -432,7 +432,7 @@ function App() {
     <div className="app">
       {/* SIDEBAR */}
       <aside className="control-panel">
-        <aside className="control-panel">
+       
         <Snowfall
         color="white"
         snowflakeCount={100}
