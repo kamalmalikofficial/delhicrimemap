@@ -429,6 +429,11 @@ function App() {
     <div className="app">
       {/* SIDEBAR */}
       <aside className="control-panel">
+        <aside className="control-panel">
+        <Snowfall
+        color="white"
+        snowflakeCount={100}
+       />
         <div className="panel-top">
           <div className="title">
             <h1>Delhi Crime Map</h1>
